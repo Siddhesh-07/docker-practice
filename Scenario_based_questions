@@ -1,0 +1,6 @@
+1. Container exits immediately after starting
+
+-- check status and logs   # check if app exits.. Docker containers run as long as their primary process (PID 1) is running. if ps exists the container stops
+--  docker ps -a
+    docker logs <container>
+    docker inspect <container>
