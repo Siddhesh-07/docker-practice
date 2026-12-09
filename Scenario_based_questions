@@ -4,3 +4,23 @@
 --  docker ps -a
     docker logs <container>
     docker inspect <container>
+
+2. Container is running but application is inaccessible
+
+-- all the above + port mapping
+
+3. Docker container is consuming 100% CPU
+
+-- check resource utilization and limit cpu
+-- docker run --cpus="1.5" myapp
+
+4. Container is getting OOMKilled
+
+-- check memory usage and increase the limits
+-- docker run --memory=512m --memory-swap=512m myapp
+
+5. Container data is lost after restarting
+
+-- use docker volumes, as data is not persistent in container
+--  docker volume create appdata
+    docker run -d -v appdata:/data myapp
