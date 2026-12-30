@@ -26,6 +26,8 @@ Hands-on assignments
 Interview question bank
 Seven-day preparation plan
 Mock interview practice
+
+
 1. Complete Docker syllabus
 #   Topic                                     Priority
 1    Docker fundamentals and architecture      Critical 2    Docker images and containers              Critical 3    Dockerfile and its instructions           Critical 4    Build context, image layers and caching   Critical 5    Docker networking                         Critical 6    Docker volumes and storage                Critical 7    Docker Compose                            Critical 8    Multi-stage builds and optimization       Critical 9    Docker security and best practices        High 10   Troubleshooting and debugging             Critical 11   Docker registries and ECR                 High 12   Resource management                       High 13   Logging and monitoring                    High 14   Docker Swarm and orchestration basics     Medium 15   Docker with Jenkins and GitHub Actions    Critical 16   Docker with AWS ECS and Kubernetes        Critical
