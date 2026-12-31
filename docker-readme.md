@@ -1,32 +1,3 @@
-Docker Interview Preparation -- Complete Guide for 2 YOE DevOps Engineer
-A practical Docker preparation guide for DevOps interviews targeting approximately 1--2 years of experience. The goal is not just to memorize definitions, but to understand Docker internals, write Dockerfiles, build and run containers, troubleshoot production-like issues, and explain Docker's role in CI/CD and AWS deployments.
-Table of Contents
-Complete Docker syllabus
-Docker fundamentals
-Virtual machines vs containers
-Docker architecture
-Docker Engine vs Docker Desktop
-Container isolation
-Images and containers
-Important Docker commands
-Dockerfile
-Docker image layers and caching
-Multi-stage builds and optimization
-Docker networking
-Volumes and storage
-Docker Compose
-Docker security
-Troubleshooting scenarios
-Registries and AWS ECR
-Resource management
-Logging and monitoring
-Docker Swarm and Kubernetes
-Docker in CI/CD
-Hands-on assignments
-Interview question bank
-Seven-day preparation plan
-Mock interview practice
-
 
 1. Complete Docker syllabus
 #   Topic                                     Priority
